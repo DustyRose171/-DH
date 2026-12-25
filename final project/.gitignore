@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/cards/
+data/raw/external/
+tmp_*.html
+work_*.txt
+.DS_Store
